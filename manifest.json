@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "0.12.0",
+  "packVersion": "0.13.0",
   "minecraft": "26.2",
   "fabricLoader": "0.19.5",
   "java": 25,
@@ -143,6 +143,17 @@
       "version": "0.1.0",
       "source": "https://github.com/ttjssd/Greenfield-Distribution",
       "license": "GREENFIELD original"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "hash": "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e",
+      "algorithm": "SHA512",
+      "size": 110203,
+      "name": "Fresh Animations: Player Extension",
+      "version": "1.1.0",
+      "source": "https://modrinth.com/resourcepack/fa-player-extension",
+      "license": "LicenseRef-All-Rights-Reserved (official modpack/server use terms)"
     }
   ]
 }

@@ -19,9 +19,10 @@ Client files are downloaded directly from the original Modrinth CDN and are not 
 | Reese's Sodium Options | 2.2.4 | MIT · https://modrinth.com/mod/reeses-sodium-options |
 | Sodium Extra | 0.9.3 | LGPL-3.0-only · https://modrinth.com/mod/sodium-extra |
 | Fresh Animations | 1.11.2 | Custom terms · https://modrinth.com/resourcepack/fresh-animations |
+| Fresh Animations: Player Extension | 1.1.0 | FreshLX custom terms · https://modrinth.com/resourcepack/fa-player-extension |
 | Solas Shader | 3.7b | All Rights Reserved · https://modrinth.com/shader/solas-shader |
 
-Fresh Animations is by FreshLX. The published terms permit modpack/server use but restrict standalone redistribution. GREENFIELD references its official download and does not embed or modify it. The paid FA+Player add-on is excluded.
+Fresh Animations is by FreshLX. The published terms permit modpack/server use but restrict standalone redistribution. GREENFIELD references its official download and does not embed or modify it. The public Fresh Animations: Player Extension 1.1.0 is included by reference to its official Modrinth CDN. Its official project lists Minecraft 26.2 and requires EMF/ETF, already supplied. Early-access/patron-only builds are not included. The original ZIP is not modified or rehosted.
 Solas is by Septonious. Its original official CDN download is used; no copy is rehosted in this repository or release archive.
 
 Fabric Loader 0.19.5 is obtained from Fabric's official Maven/meta service: https://github.com/FabricMC/fabric-loader (Apache-2.0).
