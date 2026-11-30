@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "0.14.0",
+  "packVersion": "0.15.0",
   "minecraft": "26.2",
   "fabricLoader": "0.19.5",
   "java": 25,
@@ -113,7 +113,7 @@
     },
     {
       "path": "resourcepacks/GREENFIELD-Foundation-0.1.0.zip",
-      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.12.0/GREENFIELD-Foundation-0.1.0.zip",
+      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.15.0/GREENFIELD-Foundation-0.1.0.zip",
       "hash": "64a083ecbf8d809ee1367cd1ef5bedb55c4b62d4050cba224eae267721f9c382",
       "algorithm": "SHA256",
       "size": 2276,
@@ -123,22 +123,22 @@
       "license": "GREENFIELD original"
     },
     {
-      "path": "mods/greenfield-inventory-0.9.0.jar",
-      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.14.0/greenfield-inventory-0.9.0.jar",
-      "hash": "99401f600e4137f74e6be5a611aa980a4c06d9ee500f6ae1b9c1eda7e447857f",
+      "path": "mods/greenfield-inventory-0.10.0.jar",
+      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.15.0/greenfield-inventory-0.10.0.jar",
+      "hash": "6fa5331815fbc4a96ff75aed9d91e9b05b0c62625531b0e5e751a2b1ecacd402",
       "algorithm": "SHA256",
-      "size": 19502549,
+      "size": 19535971,
       "name": "GREENFIELD Inventory",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "source": "https://github.com/ttjssd/Greenfield-Distribution",
       "license": "GREENFIELD original"
     },
     {
       "path": "resourcepacks/GREENFIELD-Inventory-0.1.0.zip",
-      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.12.0/GREENFIELD-Inventory-0.1.0.zip",
-      "hash": "f8a237bcca7313bacff05048e00b59a8b15e04696059f48c8723c149e0f90b4c",
+      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.15.0/GREENFIELD-Inventory-0.1.0.zip",
+      "hash": "494e82e330164f5ebab8a93e8fd1cc96b46828371e15849e594a26bd587915cb",
       "algorithm": "SHA256",
-      "size": 19436841,
+      "size": 19465629,
       "name": "GREENFIELD Inventory Assets",
       "version": "0.1.0",
       "source": "https://github.com/ttjssd/Greenfield-Distribution",
