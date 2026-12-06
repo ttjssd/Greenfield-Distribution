@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "0.16.0",
+  "packVersion": "0.16.1",
   "minecraft": "26.2",
   "fabricLoader": "0.19.5",
   "java": 25,
@@ -113,7 +113,7 @@
     },
     {
       "path": "resourcepacks/GREENFIELD-Foundation-0.1.0.zip",
-      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.16.0/GREENFIELD-Foundation-0.1.0.zip",
+      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.16.1/GREENFIELD-Foundation-0.1.0.zip",
       "hash": "64a083ecbf8d809ee1367cd1ef5bedb55c4b62d4050cba224eae267721f9c382",
       "algorithm": "SHA256",
       "size": 2276,
@@ -123,19 +123,19 @@
       "license": "GREENFIELD original"
     },
     {
-      "path": "mods/greenfield-inventory-0.11.0.jar",
-      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.16.0/greenfield-inventory-0.11.0.jar",
-      "hash": "dd7d9f56a7dec8a4ab08fd4a67a158ff3f01b66aff3d4eb661eef83d15943f54",
+      "path": "mods/greenfield-inventory-0.11.1.jar",
+      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.16.1/greenfield-inventory-0.11.1.jar",
+      "hash": "248e5d4ea1cfeef44a2021a9e1bd13055c9f6dbfc8fb14f3560d7bf894976dca",
       "algorithm": "SHA256",
-      "size": 20453173,
+      "size": 20453184,
       "name": "GREENFIELD Inventory",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "source": "https://github.com/ttjssd/Greenfield-Distribution",
       "license": "GREENFIELD original"
     },
     {
       "path": "resourcepacks/GREENFIELD-Inventory-0.1.0.zip",
-      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.16.0/GREENFIELD-Inventory-0.1.0.zip",
+      "url": "https://github.com/ttjssd/Greenfield-Distribution/releases/download/v0.16.1/GREENFIELD-Inventory-0.1.0.zip",
       "hash": "ee1452f496e5b9886645ab0ed41aa41cd7a5ce5dafd50a3abf6fa7d16600869f",
       "algorithm": "SHA256",
       "size": 20301674,
